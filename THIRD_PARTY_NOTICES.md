@@ -1,3 +1,10 @@
+# 第三者のライセンス表示
+
+このプロジェクトは Expo のひな形をもとに作っています。次のライセンスは、ひな形に由来する部分だけに適用されます。アプリ全体に適用されるものではありません。
+
+## Expo
+
+```text
 The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
@@ -19,3 +26,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
