@@ -5,7 +5,7 @@ export const colors = {
   fg: "#26251f",
   sub: "#6b685e",
   line: "#dedbd1",
-  accent: "#28705a",
-  onAccent: "#ffffff",
+  accent: "#f2b53a",
+  onAccent: "#26251f",
   late: "#b3401f",
 };
