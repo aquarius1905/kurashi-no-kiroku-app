@@ -3,14 +3,13 @@ import { useState } from "react";
 import { Alert, Pressable, StyleSheet, Text, View } from "react-native";
 import { daysSince, formatDate, getToday, sortDates, toDateString, type Item } from "../lib/items";
 import { commit } from "../lib/store";
-import { useColors } from "../theme";
+import { colors as c } from "../theme";
 import { Button } from "./Button";
 import { CycleDialog } from "./CycleDialog";
 
 type Props = { item: Item; today: string; onCycleSet: () => void };
 
 export function ItemCard({ item, today, onCycleSet }: Props) {
-  const c = useColors();
   const [open, setOpen] = useState(false);
   const [editingCycle, setEditingCycle] = useState(false);
 

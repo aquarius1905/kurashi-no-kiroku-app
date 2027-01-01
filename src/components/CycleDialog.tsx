@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Alert, Modal, StyleSheet, Text, TextInput, View } from "react-native";
 import { MAX_CYCLE, parseCycle, type Item } from "../lib/items";
-import { useColors } from "../theme";
+import { colors as c } from "../theme";
 import { Button } from "./Button";
 
 type Props = {
@@ -11,7 +11,6 @@ type Props = {
 };
 
 export function CycleDialog({ item, onClose, onSave }: Props) {
-  const c = useColors();
   const [text, setText] = useState(item.cycle ? String(item.cycle) : "");
 
   function save() {

@@ -1,13 +1,11 @@
 import { Alert, StyleSheet, Text, View } from "react-native";
 import { exportBroken, importBackup } from "../lib/backup";
 import { load, startOver } from "../lib/store";
-import { useColors } from "../theme";
+import { colors as c } from "../theme";
 import { Button } from "./Button";
 
 /** 保存データを読み込めなかったときの案内。元の記録は、ここで選ぶまで上書きしない */
 export function LoadFailed({ raw }: { raw: string | null }) {
-  const c = useColors();
-
   function confirmStartOver() {
     Alert.alert("空の状態で始める", "読み込めなかった元の記録は消えます。よろしいですか？", [
       { text: "やめる", style: "cancel" },

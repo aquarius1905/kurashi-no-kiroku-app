@@ -11,10 +11,9 @@ import { exportBackup, importBackup } from "./src/lib/backup";
 import { sortByUrgency } from "./src/lib/items";
 import { areRemindersAllowed, requestReminders } from "./src/lib/reminders";
 import { getState, load, subscribe } from "./src/lib/store";
-import { useColors } from "./src/theme";
+import { colors as c } from "./src/theme";
 
 function Main() {
-  const c = useColors();
   const state = useSyncExternalStore(subscribe, getState);
   const [remindersAllowed, setRemindersAllowed] = useState(true);
 
@@ -39,7 +38,7 @@ function Main() {
 
   return (
     <SafeAreaView style={[styles.screen, { backgroundColor: c.bg }]}>
-      <StatusBar style="auto" />
+      <StatusBar style="dark" />
       <ScrollView
         style={styles.screen}
         contentContainerStyle={styles.content}

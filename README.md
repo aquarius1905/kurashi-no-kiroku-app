@@ -76,7 +76,7 @@ src/
 │   ├── reminders.ts     通知の許可と予約
 │   ├── backup.ts        バックアップ
 │   └── quietExpoGo.ts   Expo Go で毎回出る案内を止める
-└── theme.ts             ライト／ダークの配色
+└── theme.ts             配色（端末のダークモードでも変えない）
 ```
 
 ### ビルドした状態で試す

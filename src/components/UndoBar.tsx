@@ -1,9 +1,8 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { dismissUndo, undoLast } from "../lib/store";
-import { useColors } from "../theme";
+import { colors as c } from "../theme";
 
 export function UndoBar({ message }: { message: string }) {
-  const c = useColors();
   return (
     <View style={[styles.bar, { backgroundColor: c.fg }]} accessibilityLiveRegion="polite">
       <Text style={[styles.message, { color: c.bg }]}>{message}</Text>

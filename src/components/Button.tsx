@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, Text } from "react-native";
-import { useColors } from "../theme";
+import { colors as c } from "../theme";
 
 type Props = {
   title: string;
@@ -11,7 +11,6 @@ type Props = {
 };
 
 export function Button({ title, onPress, main, small, disabled, label }: Props) {
-  const c = useColors();
   return (
     <Pressable
       accessibilityRole="button"
@@ -24,7 +23,7 @@ export function Button({ title, onPress, main, small, disabled, label }: Props) 
         styles.button,
         small && styles.small,
         {
-          // 押せないときに半透明にすると、ダークモードで文字が読めなくなるので色を変える
+          // 押せないときに半透明にすると文字が読みにくいので、色を変える
           backgroundColor: disabled ? c.line : main ? c.accent : c.card,
           borderColor: main && !disabled ? c.accent : c.line,
           opacity: pressed ? 0.7 : 1,

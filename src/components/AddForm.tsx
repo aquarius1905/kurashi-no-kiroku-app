@@ -2,11 +2,10 @@ import { useState } from "react";
 import { Alert, Keyboard, StyleSheet, TextInput, View } from "react-native";
 import { MAX_CYCLE, newId, parseCycle } from "../lib/items";
 import { commit } from "../lib/store";
-import { useColors } from "../theme";
+import { colors as c } from "../theme";
 import { Button } from "./Button";
 
 export function AddForm({ onCycleSet }: { onCycleSet: () => void }) {
-  const c = useColors();
   const [name, setName] = useState("");
   const [cycleText, setCycleText] = useState("");
   const input = [styles.input, { color: c.fg, backgroundColor: c.card, borderColor: c.line }];
