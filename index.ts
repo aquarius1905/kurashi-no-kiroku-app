@@ -1,3 +1,4 @@
+import "./src/lib/quietExpoGo"; // ほかの import より先に読み込む
 import { registerRootComponent } from "expo";
 
 import App from "./App";
