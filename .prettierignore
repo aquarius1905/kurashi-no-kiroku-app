@@ -1,0 +1,11 @@
+node_modules
+android
+ios
+.expo
+.claude
+dist
+package-lock.json
+LICENSE
+AGENTS.md
+CLAUDE.md
+.github

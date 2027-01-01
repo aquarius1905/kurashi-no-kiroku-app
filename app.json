@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "暮らしの記録",
+    "slug": "kurashi-no-kiroku",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.koshinyk.kurashinokiroku"
+    },
+    "android": {
+      "package": "com.koshinyk.kurashinokiroku",
+      "adaptiveIcon": {
+        "backgroundColor": "#28705a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#28705a",
+          "enableRemoteNotifications": false
+        }
+      ]
+    ]
+  }
+}
