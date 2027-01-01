@@ -27,7 +27,7 @@ export function ItemCard({ item, today, onCycleSet }: Props) {
   function record(date: string) {
     if (date > getToday()) return;
     if (item.dates.includes(date)) {
-      Alert.alert(`${formatDate(date)}は記録ずみです`);
+      Alert.alert(`${formatDate(date)}は記録済みです`);
       return;
     }
     const label = date === getToday() ? "今日" : formatDate(date);
@@ -96,7 +96,7 @@ export function ItemCard({ item, today, onCycleSet }: Props) {
         </View>
         <View style={styles.actions}>
           <Button
-            title={doneToday ? "記録ずみ" : "今日やった"}
+            title={doneToday ? "記録済み" : "今日やった"}
             main
             disabled={doneToday}
             onPress={() => record(getToday())}
