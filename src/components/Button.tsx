@@ -24,15 +24,16 @@ export function Button({ title, onPress, main, small, disabled, label }: Props) 
         styles.button,
         small && styles.small,
         {
-          backgroundColor: main ? c.accent : c.card,
-          borderColor: main ? c.accent : c.line,
-          opacity: disabled ? 0.5 : pressed ? 0.7 : 1,
+          // 押せないときに半透明にすると、ダークモードで文字が読めなくなるので色を変える
+          backgroundColor: disabled ? c.line : main ? c.accent : c.card,
+          borderColor: main && !disabled ? c.accent : c.line,
+          opacity: pressed ? 0.7 : 1,
         },
       ]}
     >
       <Text
         style={{
-          color: main ? c.onAccent : c.fg,
+          color: disabled ? c.sub : main ? c.onAccent : c.fg,
           fontSize: small ? 14 : 16,
           fontWeight: main ? "600" : "400",
         }}

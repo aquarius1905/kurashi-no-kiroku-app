@@ -17,7 +17,7 @@ const dark: Colors = {
   bg: "#1b1c1a",
   card: "#272826",
   fg: "#eeece4",
-  sub: "#a9a69b",
+  sub: "#c4c1b6",
   line: "#3d3e3a",
   accent: "#7cc7ad",
   onAccent: "#12241d",
